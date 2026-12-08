@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Home Grocery Inventory & Shopping Manager
 
 A complete, user-friendly web application for managing household grocery items, shopping lists, purchase history, and expenses tracking.
@@ -342,3 +343,6 @@ For issues or questions, refer to the Django documentation:
 ---
 
 **Happy Grocery Managing! 🎉**
+=======
+# Home-Grocery-Management
+>>>>>>> 9a256d674bdbc33868bf9d21800876d3f183506c
